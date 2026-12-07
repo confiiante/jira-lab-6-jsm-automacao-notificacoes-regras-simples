@@ -65,7 +65,7 @@ Os prints abaixo registram a configuração das regras, os testes realizados e a
 
 ### 2. Regra 1 — Notificação de ticket urgente
 
-![Regra de ticket urgente](print/regra1.png)
+![Regra de ticket urgente](prints/regra1.png)
 
 ### 3. E-mail com Smart Values da Regra 1
 
