@@ -1,0 +1,1 @@
+# jira-lab-6-jsm-automacao-notificacoes-regras-simples
