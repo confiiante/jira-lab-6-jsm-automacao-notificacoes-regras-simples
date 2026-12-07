@@ -61,31 +61,27 @@ Os prints abaixo registram a configuração das regras, os testes realizados e a
 
 ### 1. Área de automação do projeto
 
-![Automação do projeto](prints/automacao-projeto.png)
+![Automação do projeto](prints/automacão.PNG)
 
 ### 2. Regra 1 — Notificação de ticket urgente
 
-![Regra de ticket urgente](img/regra-ticket-urgente.png)
+![Regra de ticket urgente](print/regra1.png)
 
 ### 3. E-mail com Smart Values
 
-![Notificação por e-mail](img/email-smart-values.png)
+![Notificação por e-mail](prints/email-personalizado.png)
 
 ### 4. Regra 2 — Reabertura após comentário do cliente
 
-![Regra de reabertura](img/regra-reabertura.png)
+![Regra de reabertura](prints/regra2.png)
 
 ### 5. Regra 3 — Lembrete de ticket parado
 
-![Regra de lembrete](img/regra-lembrete.png)
+![Regra de lembrete](prints/regra3.png)
 
 ### 6. Registro de auditoria
 
-![Registro de auditoria](img/registro-auditoria.png)
-
-### 7. Configurações de notificações do projeto
-
-![Notificações do projeto](img/notificacoes.png)
+![Registro de auditoria](prints/auditorialog.png)
 
 ## O que aprendi
 
