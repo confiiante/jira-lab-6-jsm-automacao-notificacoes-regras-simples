@@ -61,7 +61,7 @@ Os prints abaixo registram a configuração das regras, os testes realizados e a
 
 ### 1. Área de automação do projeto
 
-![Automação do projeto](prints/automacão.PNG)
+![Automação do projeto](prints/automação.PNG)
 
 ### 2. Regra 1 — Notificação de ticket urgente
 
