@@ -84,7 +84,7 @@ Os prints abaixo registram a configuração das regras, os testes realizados e a
 
 ### 7. Logs da Auditoria das Automações
 
-![Regra de lembrete](prints/
+![Regra de lembrete](prints/auditorialog.png)
 
 
 ## O que aprendi
@@ -93,7 +93,7 @@ Os prints abaixo registram a configuração das regras, os testes realizados e a
 - Como utilizar gatilhos, condições e ações para automatizar processos.
 - Como configurar notificações por e-mail de acordo com a prioridade dos tickets.
 - Como utilizar Smart Values para inserir informações dinâmicas nas mensagens.
-- Como automatizar a reabertura de solicitações após novos comentários dos clientes.
+- Como automatizar a mudança de status/reabertura de solicitações após novos comentários dos clientes.
 - Como utilizar regras agendadas para identificar tickets sem movimentação.
 - Como consultar o Registro de auditoria para validar execuções e identificar falhas nas automações.
 - Como a automação contribui para reduzir tarefas repetitivas e melhorar o acompanhamento dos chamados em um Help Desk.
