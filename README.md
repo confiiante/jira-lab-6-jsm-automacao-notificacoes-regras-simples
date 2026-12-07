@@ -67,21 +67,25 @@ Os prints abaixo registram a configuração das regras, os testes realizados e a
 
 ![Regra de ticket urgente](print/regra1.png)
 
-### 3. E-mail com Smart Values
+### 3. E-mail com Smart Values da Regra 1
 
 ![Notificação por e-mail](prints/email-personalizado.png)
 
-### 4. Regra 2 — Reabertura após comentário do cliente
+### 4. Regra 2 — Transferência após comentário do cliente
 
-![Regra de reabertura](prints/regra2.png)
+![Regra de Mudança de Status](prints/regra2.png)
 
-### 5. Regra 3 — Lembrete de ticket parado
+### 5. Email de aviso da Regra 2
+![Email de Aviso](prints/mudança-status.png)
+
+### 6. Regra 3 — Lembrete de ticket parado
 
 ![Regra de lembrete](prints/regra3.png)
 
-### 6. Registro de auditoria
+### 7. Logs da Auditoria das Automações
 
-![Registro de auditoria](prints/auditorialog.png)
+![Regra de lembrete](prints/
+
 
 ## O que aprendi
 
